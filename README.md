@@ -37,7 +37,3 @@ This project is a personal study repository where I implement various data struc
 ## Contributing
 
 This project is for personal learning, but suggestions and improvements are welcome! Feel free to open issues or pull requests.
-
-## License
-
-This project is licensed under the MIT License.
